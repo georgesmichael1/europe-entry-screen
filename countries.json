@@ -29,8 +29,8 @@
    "score": 11,
    "rank": 1,
    "tech": "Solar + storage",
-   "cash": "Published: EUR 40,000/MW reference for the capacity reservation charge (Latham & Watkins on RDL 7/2026, 11 May 2026). CALCULATED 50 MW x EUR 40/kW = EUR 2.0m over the permit life, accruing monthly",
-   "cashok": "pass at signature, fail by month 12"
+   "cash": "NOT ESTABLISHED. The capacity reservation charge is the P1 capacity power term from the CNMC tolls x factor k x kW (RDL 7/2026, in force 22 March 2026). The only published euro figure, EUR 40,000/MW, is the cumulative threshold at which holders of older demand permits may ask for their bank guarantee back, not a rate that applies to a generator. No per-MW charge for a solar-plus-storage project is published; the document is the decree and the CNMC tolls",
+   "cashok": "not established"
   },
   {
    "code": "GR",
@@ -71,8 +71,8 @@
    "score": 9,
    "rank": 3,
    "tech": "Solar + storage",
-   "cash": "Published: PLN 60/kW advance payment towards the connection fee, cap PLN 6m (CMS on the 13 March 2026 act). CALCULATED 50 MW x PLN 60/kW = PLN 3.0m; the euro figure needs an FX rate that is not sourced here",
-   "cashok": "fail"
+   "cash": "Two instruments, both from the act of 13 March 2026 in force 30 April 2026. Cash: advance payment towards the connection fee, PLN 60/kW capped at PLN 6m (CMS), so PLN 3.0m at 50 MW, plus a non-refundable application fee of PLN 1/kW capped at PLN 100,000 (Baker McKenzie). Refundable: performance security of PLN 30/kW for the first 100 MW, PLN 60/kW above, capped at PLN 12m (von Zanthier & Dachowski). The euro verdict is unverified: PLN 3.05m passes a EUR 400,000 cap only if EUR/PLN exceeds 7.6, and no dated FX source is in this store",
+   "cashok": "unverified in euro; PLN 3.05m cash"
   },
   {
    "code": "IT",
