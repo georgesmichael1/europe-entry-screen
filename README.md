@@ -28,7 +28,11 @@ A market that only works at platform scale was not going to make the five, and n
 
 ## The cash test
 
-The cap is a column, not a filter: EUR 400,000 of out-of-pocket cash for the grid connection agreement plus the concession agreement, guarantees excluded. Nothing is dropped for being expensive. Only two cash figures in this store are published. Spain: EUR 40,000/MW reference for the capacity reservation charge under RDL 7/2026 (Latham & Watkins, 11 May 2026), accruing monthly, with the 12-month cumulative shown as a calculation from 50 MW x EUR 40/kW. Poland: PLN 60/kW advance payment towards the connection fee (CMS on the act of 13 March 2026), with PLN 3.0m at 50 MW shown as a calculation and the euro conversion flagged as needing an unsourced FX rate. Every other market reads not published, with the document that would contain it named.
+The cap is a column, not a filter: EUR 400,000 of out-of-pocket cash for the grid connection agreement plus the concession agreement, guarantees excluded. Nothing is dropped for being expensive.
+
+Only two markets have a published cash figure, and one of them is withdrawn. Spain is **not established**: the capacity reservation charge is the P1 capacity power term from the CNMC tolls multiplied by factor k and by kW, and the only published euro figure, EUR 40,000/MW, is the threshold at which holders of older demand permits may reclaim a bank guarantee, not a rate for a generator. Poland separates two instruments from the act of 13 March 2026: cash is the PLN 60/kW advance towards the connection fee, PLN 3.0m at 50 MW, plus a PLN 1/kW application fee; the PLN 30/kW performance security is refundable and does not count. Poland's euro verdict is unverified because no dated FX source is in the store.
+
+Every other market reads not published, with the document that would contain it named.
 
 ## The result
 
