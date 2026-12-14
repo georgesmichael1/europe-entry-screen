@@ -28,7 +28,7 @@ A market that only works at platform scale was not going to make the five, and n
 
 ## The cash test
 
-Cheap is part of the ranking, not an afterthought. For a 50 MW ticket, the cash needed to hold a grid and land position before any equipment is roughly EUR 2.0m in Spain (capacity reservation charge at the EUR 40,000/MW reference), PLN 1.5m in Poland (PLN 30/kW deposit), about EUR 2.4m in Greece (producer certificate plus connection offer guarantees), EUR 4.0m to 8.3m in Italy (ready-to-build purchase), and EUR 500,000 in Portugal (provisional auction bond). Four of the five can be entered on milestones; Italy cannot, because the price buys the authorisation.
+The cap is a column, not a filter: EUR 400,000 of out-of-pocket cash for the grid connection agreement plus the concession agreement, guarantees excluded. Nothing is dropped for being expensive. Only two cash figures in this store are published. Spain: EUR 40,000/MW reference for the capacity reservation charge under RDL 7/2026 (Latham & Watkins, 11 May 2026), accruing monthly, with the 12-month cumulative shown as a calculation from 50 MW x EUR 40/kW. Poland: PLN 60/kW advance payment towards the connection fee (CMS on the act of 13 March 2026), with PLN 3.0m at 50 MW shown as a calculation and the euro conversion flagged as needing an unsourced FX rate. Every other market reads not published, with the document that would contain it named.
 
 ## The result
 
