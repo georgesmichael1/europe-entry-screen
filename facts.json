@@ -1,7 +1,7 @@
 {
  "meta": {
   "updated": "2026-12-14T08:35:00+02:00",
-  "count": 96,
+  "count": 101,
   "note": "One row per published figure. Publisher, URL and the date the figure was checked at source. No row is our own sum or estimate."
  },
  "facts": [
@@ -1060,6 +1060,61 @@
    "publisher": "Inspiratia",
    "url": "https://inspiratia.com/article/undo-group-buys-50mwp-italian-solar-portfolio-from-alpicapital",
    "checked": "2026-07-27"
+  },
+  {
+   "id": "es-cash",
+   "code": "ES",
+   "metric": "Reference cash tied up by a permit: capacity reservation charge replaces the bank guarantee",
+   "value": "40,000",
+   "unit": "EUR/MW",
+   "period": "2026",
+   "publisher": "Latham & Watkins on RDL 7/2026",
+   "url": "https://www.lw.com/en/insights/new-grid-access-rules-in-spain-key-takeaways",
+   "checked": "2026-05-11"
+  },
+  {
+   "id": "pl-cash",
+   "code": "PL",
+   "metric": "Connection deposit, first 100 MW",
+   "value": "30",
+   "unit": "PLN/kW",
+   "period": "2026",
+   "publisher": "PSE via the Poland store",
+   "url": "https://www.pse.pl/biuro-prasowe/aktualnosci/-/asset_publisher/fwWgbbtxcZUt/content/ustawa-sieciowa-przynosi-efekty-pse-podsumowuja-pol-roku-dzialania-uc84",
+   "checked": "2026-12-01"
+  },
+  {
+   "id": "gr-cash-cert",
+   "code": "GR",
+   "metric": "Producer certificate guarantee",
+   "value": "35,000",
+   "unit": "EUR/MW",
+   "period": "2026",
+   "publisher": "MitOS guide to Greek guarantee letters (law 4685/2020 art 11A)",
+   "url": "https://ariadnelabs.eu/guides/letters-of-guarantee-renewables-greece.html",
+   "checked": "2026-10-20"
+  },
+  {
+   "id": "gr-cash-offer",
+   "code": "GR",
+   "metric": "Connection offer guarantee, tiered rate, 30% posted from 31 October 2024",
+   "value": "42, 21, 14 and 7",
+   "unit": "EUR/kW by tier",
+   "period": "2026",
+   "publisher": "MitOS guide to Greek guarantee letters",
+   "url": "https://ariadnelabs.eu/guides/letters-of-guarantee-renewables-greece.html",
+   "checked": "2026-10-20"
+  },
+  {
+   "id": "pt-cash",
+   "code": "PT",
+   "metric": "Provisional bond per auction application",
+   "value": "500,000",
+   "unit": "EUR",
+   "period": "2026",
+   "publisher": "CS Associados, legal update on the capacity auctions",
+   "url": "https://www.csassociados.pt/xms/files/v2/Conhecimento_2026/CS_Legal_Update_Leiloes_capacidade_de_rede_Out26.pdf",
+   "checked": "2026-10-30"
   }
  ]
 }
