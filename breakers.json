@@ -1,0 +1,55 @@
+{
+ "meta": {
+  "updated": "2026-12-14T08:35:00+02:00"
+ },
+ "breakers": [
+  {
+   "code": "ES",
+   "risk": "The firmness coefficient comes out low for solar hybrids",
+   "effect": "A solar-plus-battery would bid worse than a plain battery, so the solar half stops earning a capacity payment.",
+   "evidence": "No convocatoria has been published, so the coefficients are unknown; this is the single unquantified number in the Spanish case."
+  },
+  {
+   "code": "ES",
+   "risk": "RTB prices keep falling",
+   "effect": "Buying is cheap, but the same fall means an exit at development stage earns nothing; only operating assets hold value.",
+   "evidence": "nTeaser: EUR 120,500/MWp in 1Q24 to EUR 38,000/MWp in 1Q26."
+  },
+  {
+   "code": "PL",
+   "risk": "The grid act makes connection abundant",
+   "effect": "If 80 GW of released capacity becomes 80 GW of buildable projects, development margin compresses.",
+   "evidence": "PSE six-month review, 1 December 2026."
+  },
+  {
+   "code": "PL",
+   "risk": "Solar capture keeps deteriorating",
+   "effect": "Value factor 0.60 and 5.08% curtailment, with solar compounding at about 17% a year.",
+   "evidence": "Wattlas value factors to November 2026, via the Poland store."
+  },
+  {
+   "code": "GR",
+   "risk": "The merchant spread closes",
+   "effect": "Curtailment and midday cannibalisation cut battery revenue toward the CfD reference, and a merchant unit earns its contract and nothing more.",
+   "evidence": "Curtailment up 20.6% in H1 2026; day-ahead average EUR 106.68/MWh for 2026."
+  },
+  {
+   "code": "GR",
+   "risk": "The EU grant window closes",
+   "effect": "The METLEN template used EUR 81m of recovery money in a EUR 170m project; without it the equity requirement roughly doubles.",
+   "evidence": "CEEC Capital Projects, 17 October 2026."
+  },
+  {
+   "code": "IT",
+   "risk": "MACSE clearing keeps falling",
+   "effect": "Two auctions, two declines; a third round at the same oversubscription turns the 15-year contract into a floor.",
+   "evidence": "Terna, 24 November 2026: 16 GWh awarded, bids nearly three times volume, clearing 12% below the first auction."
+  },
+  {
+   "code": "PT",
+   "risk": "The capacity mechanism is not approved",
+   "effect": "The battery stays merchant in the most solar-saturated part of Iberia, against Spanish batteries that already hold permits.",
+   "evidence": "Pre-notification delivered to the Commission on 19 November 2026; approval is not a decision the Portuguese government controls."
+  }
+ ]
+}
