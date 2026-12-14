@@ -1,14 +1,14 @@
 {
  "meta": {
   "updated": "2026-12-14T08:35:00+02:00",
-  "count": 101,
+  "count": 105,
   "note": "One row per published figure. Publisher, URL and the date the figure was checked at source. No row is our own sum or estimate."
  },
  "facts": [
   {
    "id": "gr-dapeep",
    "code": "GR",
-   "metric": "Modelled annual revenue, two-hour standalone battery, main case",
+   "metric": "Modelled annual revenue, two-hour standalone battery, full year, main case",
    "value": "157,057",
    "unit": "EUR/MW/yr",
    "period": "2026",
@@ -41,7 +41,7 @@
   {
    "id": "gr-ceiling3",
    "code": "GR",
-   "metric": "Strike or ceiling price, third storage auction",
+   "metric": "Strike or ceiling price, third storage auction (200 MW, four-hour units)",
    "value": "145,000",
    "unit": "EUR/MW/yr",
    "period": "2025",
@@ -1111,6 +1111,50 @@
    "metric": "Provisional bond per auction application",
    "value": "500,000",
    "unit": "EUR",
+   "period": "2026",
+   "publisher": "CS Associados, legal update on the capacity auctions",
+   "url": "https://www.csassociados.pt/xms/files/v2/Conhecimento_2026/CS_Legal_Update_Leiloes_capacidade_de_rede_Out26.pdf",
+   "checked": "2026-10-30"
+  },
+  {
+   "id": "gr-dapeep-4h",
+   "code": "GR",
+   "metric": "Modelled revenue, four-hour standalone battery, second half of 2026 only",
+   "value": "100,885",
+   "unit": "EUR/MW",
+   "period": "H2 2026",
+   "publisher": "DAPEEP study via Balkan Green Energy News",
+   "url": "https://balkangreenenergynews.com/first-greek-batteries-to-claim-up-to-eur-157-000-per-mw-in-2026/",
+   "checked": "2026-02-17"
+  },
+  {
+   "id": "gr-award3",
+   "code": "GR",
+   "metric": "Third storage auction: highest and lowest awarded price",
+   "value": "43,927-58,773",
+   "unit": "EUR/MW/yr",
+   "period": "Mar 2025",
+   "publisher": "RAAEY",
+   "url": "https://www.raaey.gr/wp-content/uploads/2026/09/003-GKIZAS-RAAEY-90th-TIF-v2.pdf",
+   "checked": "2026-09-05"
+  },
+  {
+   "id": "it-rtb-avg",
+   "code": "IT",
+   "metric": "Average ready-to-build solar transaction value",
+   "value": "123,400",
+   "unit": "EUR/MWp",
+   "period": "Q2 2026",
+   "publisher": "nTeaser via pv magazine Italia",
+   "url": "https://www.pv-magazine.it/2026/07/23/progetti-rtb-nteaser-in-tre-mesi-saliti-da-72-000-150-000-e-mwp-a-80-000-166-000-e-mwp/",
+   "checked": "2026-07-23"
+  },
+  {
+   "id": "pt-bond-def",
+   "code": "PT",
+   "metric": "Definitive bond per MVA awarded",
+   "value": "10,000",
+   "unit": "EUR/MVA",
    "period": "2026",
    "publisher": "CS Associados, legal update on the capacity auctions",
    "url": "https://www.csassociados.pt/xms/files/v2/Conhecimento_2026/CS_Legal_Update_Leiloes_capacidade_de_rede_Out26.pdf",
