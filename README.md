@@ -22,7 +22,7 @@ The buyer is a single asset or a small cluster of 30 to 100 MW, not a platform. 
 - **Poland**: PNE sold a 40 MW solar project to ORLEN in January 2026 to supply the Plock refinery.
 - **Greece**: CLARITAS sold a 16.5 MW project to Green Line in July 2026, and Elsewedy's own unit is 50 MW.
 - **Italy**: Undo Group bought a 50 MWp portfolio from AlpiCapital in July 2026, 40 MWp operating and 10 MWp ready to build.
-- **Portugal**: the auction sets a 50 MVA minimum and a 200 MVA maximum per bidder, with four hours of duration.
+- **Portugal**: 750 MVA of standalone storage across nine 400 kV lots with a four-hour duration requirement, so a 50 MVA battery sits inside one lot.
 
 A market that only works at platform scale was not going to make the five, and none of the twenty-eight no markets changes verdict because of the ticket size: they fail on the grid, the offtake or the price before size comes into it.
 
@@ -38,7 +38,7 @@ The top five, in order:
 
 1. **Spain**. Buy ready-to-build solar at EUR 38,000/MWp and co-locate a battery. The capacity market is the upside and has no published call.
 2. **Poland**. Wind-led, with solar plus storage second. The connection ticket is PLN 30/kW and 80 GW of capacity is being reissued.
-3. **Greece**. Standalone four-hour batteries. DAPEEP models EUR 157,057/MW/yr for a two-hour unit in 2026; the state allocated 4.7 GW of merchant connections in November from 831 applications.
+3. **Greece**. Standalone four-hour batteries. DAPEEP models EUR 100,885/MW for a four-hour unit over H2 2026, and EUR 157,057/MW for a two-hour unit over a full year; the state allocated 4.7 GW of merchant connections in November from 831 applications.
 4. **Italy**. Watch. Buy authorised projects, never originate a connection: 595 GW is queued and the MACSE contract fell 12% between the first and second auctions.
 5. **Portugal**. Watch. The grid title comes only from a state auction (750 MVA of storage), and the capacity mechanism that would pay for firmness was pre-notified to Brussels on 19 November 2026.
 
