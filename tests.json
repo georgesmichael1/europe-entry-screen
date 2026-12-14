@@ -1,0 +1,50 @@
+{
+ "meta": {
+  "updated": "2026-12-14T08:35:00+02:00",
+  "countries": [
+   "ES",
+   "PL",
+   "GR",
+   "IT",
+   "PT"
+  ]
+ },
+ "tests": [
+  {
+   "test": "Revenue per MWh",
+   "es": "Capacity market pending, merchant and PPA available; RTB solar at EUR 38,000/MWp means the entry price is low enough to survive a thin year.",
+   "pl": "Corporate PPA is the route; solar capture 0.60 and wind 0.94 of baseload, so the asset must be wind-led.",
+   "gr": "Batteries earn from four markets; DAPEEP models EUR 157,057/MW/yr for a two-hour unit, and a 10-year CfD is available at a EUR 145,000/MW/yr ceiling.",
+   "it": "MACSE pays for 15 years but the clearing price fell 12% between the first and second auctions.",
+   "pt": "Merchant only until the capacity mechanism is approved; the mechanism was pre-notified on 19 November 2026.",
+   "verdict": "Greece pays the most per MW today. Spain has the best entry price. Italy and Portugal pay on contracts that are still moving."
+  },
+  {
+   "test": "Connection right",
+   "es": "Permits are abundant (87.1 GW permitted, not built), so the right is bought rather than won.",
+   "pl": "Cheap and being reissued: PLN 30/kW deposit, conditions valid one year, more than 80 GW released in six months.",
+   "gr": "Competitive but open: 4.7 GW allocated in November from 831 applications, with 12-month licensing inside acceleration areas.",
+   "it": "Closed to new entrants: 595 GW of requests in Terna's register.",
+   "pt": "Closed except by auction: merchant requests suspended since 2020, 750 MVA plus 300 MVA on offer.",
+   "verdict": "Poland and Spain are the only two where a new entrant can simply buy or take a connection."
+  },
+  {
+   "test": "Development and permitting",
+   "es": "Environmental impact and the regional permit, then construction; the RTB market means most of this can be bought already done.",
+   "pl": "Environmental decision then building permit, with a 700 m wind setback and a 2026 package that would allow parallel steps.",
+   "gr": "Law 5299/2026 caps administrative licensing at 12 months inside an acceleration area, from producer certificate to operating licence.",
+   "it": "Authorisation is the binding step and it is what the RTB price is paying for.",
+   "pt": "Licensing was simplified in 2026 (Law 29/2026 and Decree-Law 130/2026), but the grid title still comes first.",
+   "verdict": "Greece now has the most predictable timeline in the set, which is new."
+  },
+  {
+   "test": "Exit and finance",
+   "es": "The deepest RTB market in Europe and falling prices: good for buying, poor for selling development margin.",
+   "pl": "An RTB market with a wide bid-ask, and banks that lend against tolling or floor contracts.",
+   "gr": "Turnkey asset trades are happening (CLARITAS sold 16.5 MW to Green Line in July 2026) and the bank market is open: Alpha Bank lent EUR 56m to a 330 MW battery.",
+   "it": "The highest RTB values in Europe, EUR 80,000-166,000/MWp, and rising.",
+   "pt": "Thin: the battery market is being created by the auction, so there is little secondary evidence yet.",
+   "verdict": "Italy is the best place to sell a project and the worst place to try to create one."
+  }
+ ]
+}
