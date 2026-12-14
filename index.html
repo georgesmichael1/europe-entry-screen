@@ -133,19 +133,20 @@ function screen(){
 }
 function top5(){
   return S.top5.top.map(t=>`<div class="card">
-    <h3>${t.rank}. ${esc(t.name)} ${vpill(t.verdict)}</h3>
+    <h3>${t.rank}. ${esc(t.name)} ${vpill(t.verdict)} <span class="pill watch" style="text-transform:none">${esc(t.tech)}</span> <span class="pill no" style="text-transform:none">EUR 400k cap: ${esc(t.cashok)}</span></h3>
     <div class="hint">${esc(t.product)}</div>
     <div class="fld"><b>Ticket: 30 to 100 MW</b><span>${esc(t.ticket)}</span></div>
     <div class="fld"><b>Scarce asset and cost</b><span>${esc(t.scarce)}</span></div>
     <div class="fld"><b>Who holds it, who decides</b><span>${esc(t.who)}</span></div>
     <div class="fld"><b>Offtake</b><span>${esc(t.offtake)}</span></div>
     <div class="fld"><b>Entry cost before capex</b><span>${esc(t.entrycost)}</span></div>
-    <div class="fld"><b>Cash to hold 50 MW, before equipment</b><span>${esc(t.cash)}</span></div>
+    <div class="fld"><b>Cash to hold 30-100 MW, before equipment</b><span>${esc(t.cash)}</span></div>
+    <div class="fld"><b>Already paid by the seller, still owed</b><span>${esc(t.paid)}</span></div>
     <div class="fld"><b>Timeline</b><span>${esc(t.timeline)}</span></div>
     <div class="fld"><b>The one thing that kills it</b><span>${esc(t.killer)}</span></div>
-  </div>`).join("")+`<div class="card"><h3>The two that just miss</h3>
+  </div>`).join("")+`<div class="card"><h3>Immediately behind, and the rest</h3>
     ${S.top5.near.map(n=>`<p><b>${esc(n.name)}.</b> ${esc(n.why)}</p>`).join("")}
-    <p class="hint">Everything else is in the screen. The full reasoning for Spain and Poland sits in their own stores from this conversation.</p></div>`;
+    <p class="hint">Nothing is dropped for being expensive: every market stays in the screen with its number and its pass or fail on the cash cap. The full reasoning for Spain and Poland sits in their own stores from this conversation.</p></div>`;
 }
 function facts(code){
   const f=S.facts.facts.filter(x=>x.code===code);
