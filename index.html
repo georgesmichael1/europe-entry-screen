@@ -102,7 +102,7 @@ function screen(){
   const v=S.countries.meta.verdicts;
   return `<div class="kpis">
     <div class="kpi"><div class="lab">Markets screened</div><div class="val">${rows.length}</div><div class="sub">EU-27 plus UK, Norway, Switzerland, Western Balkans, Moldova, Ukraine, Turkey</div></div>
-    <div class="kpi"><div class="lab">Enter</div><div class="val" style="color:#2f855a">${v.enter||0}</div><div class="sub">Spain, Greece, Poland</div></div>
+    <div class="kpi"><div class="lab">Enter</div><div class="val" style="color:#2f855a">${v.enter||0}</div><div class="sub">Spain, Greece</div></div>
     <div class="kpi"><div class="lab">Watch</div><div class="val" style="color:#b7791f">${v.watch||0}</div><div class="sub">One of the two conditions is missing</div></div>
     <div class="kpi"><div class="lab">No</div><div class="val">${v.no||0}</div><div class="sub">Closed, too small, or merchant-only</div></div>
   </div>
