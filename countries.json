@@ -27,7 +27,10 @@
    "d": 2,
    "x": 3,
    "score": 11,
-   "rank": 1
+   "rank": 1,
+   "tech": "Solar + storage",
+   "cash": "Accruing monthly: EUR 167,000 a month at the EUR 40,000/MW reference for 50 MW, EUR 2.0m cumulative at 12 months (SOURCED)",
+   "cashok": "pass at signature, fail by month 12"
   },
   {
    "code": "GR",
@@ -45,7 +48,10 @@
    "d": 2,
    "x": 2,
    "score": 9,
-   "rank": 2
+   "rank": 2,
+   "tech": "Standalone storage + solar",
+   "cash": "UNKNOWN: the connection works under the grid connection agreement are not published per MW",
+   "cashok": "unknown"
   },
   {
    "code": "PL",
@@ -63,7 +69,10 @@
    "d": 2,
    "x": 2,
    "score": 9,
-   "rank": 3
+   "rank": 3,
+   "tech": "Solar + storage",
+   "cash": "PLN 3.0m at 50 MW, about EUR 704,000, advance payment towards the connection fee (SOURCED)",
+   "cashok": "fail"
   },
   {
    "code": "IT",
@@ -81,7 +90,10 @@
    "d": 2,
    "x": 3,
    "score": 9,
-   "rank": 4
+   "rank": 4,
+   "tech": "Storage (MACSE) + solar",
+   "cash": "UNKNOWN for the connection; the asset itself is EUR 4.0m-8.3m at 50 MWp (SOURCED)",
+   "cashok": "unknown"
   },
   {
    "code": "PT",
@@ -99,7 +111,10 @@
    "d": 2,
    "x": 2,
    "score": 7,
-   "rank": 5
+   "rank": 5,
+   "tech": "Standalone storage",
+   "cash": "UNKNOWN: the EUR 500,000 bond is a guarantee, not cash (SOURCED); the cash element is the unpublished auction price",
+   "cashok": "unknown"
   },
   {
    "code": "RS",
@@ -117,7 +132,10 @@
    "d": 2,
    "x": 1,
    "score": 7,
-   "rank": 6
+   "rank": 6,
+   "tech": "Solar + storage",
+   "cash": "UNKNOWN",
+   "cashok": "unknown"
   },
   {
    "code": "RO",
@@ -135,7 +153,10 @@
    "d": 2,
    "x": 2,
    "score": 7,
-   "rank": 7
+   "rank": 7,
+   "tech": "Solar + storage",
+   "cash": "UNKNOWN: the grid auction starting price is EUR 136,000-719,000/MW, cash, but only for capacity from 2032 (SOURCED)",
+   "cashok": "unknown"
   },
   {
    "code": "TR",
@@ -153,7 +174,10 @@
    "d": 2,
    "x": 1,
    "score": 7,
-   "rank": 8
+   "rank": 8,
+   "tech": "Solar",
+   "cash": "UNKNOWN",
+   "cashok": "unknown"
   },
   {
    "code": "SE",
@@ -171,7 +195,10 @@
    "d": 2,
    "x": 2,
    "score": 7,
-   "rank": 9
+   "rank": 9,
+   "tech": "Solar + storage",
+   "cash": "UNKNOWN",
+   "cashok": "unknown"
   },
   {
    "code": "FI",
@@ -189,7 +216,10 @@
    "d": 2,
    "x": 2,
    "score": 7,
-   "rank": 10
+   "rank": 10,
+   "tech": "Solar + storage",
+   "cash": "UNKNOWN",
+   "cashok": "unknown"
   },
   {
    "code": "UK",
@@ -207,7 +237,10 @@
    "d": 1,
    "x": 3,
    "score": 7,
-   "rank": 11
+   "rank": 11,
+   "tech": "Solar + storage",
+   "cash": "UNKNOWN",
+   "cashok": "unknown"
   },
   {
    "code": "BG",
@@ -225,7 +258,10 @@
    "d": 2,
    "x": 2,
    "score": 6,
-   "rank": 12
+   "rank": 12,
+   "tech": "Solar + storage",
+   "cash": "UNKNOWN: the ESO connection fee is not published per MW",
+   "cashok": "unknown"
   },
   {
    "code": "HR",
@@ -243,7 +279,10 @@
    "d": 2,
    "x": 2,
    "score": 6,
-   "rank": 13
+   "rank": 13,
+   "tech": "Solar + storage",
+   "cash": "UNKNOWN",
+   "cashok": "unknown"
   },
   {
    "code": "HU",
@@ -261,7 +300,10 @@
    "d": 2,
    "x": 1,
    "score": 6,
-   "rank": 14
+   "rank": 14,
+   "tech": "Storage (grid tender) + solar",
+   "cash": "UNKNOWN",
+   "cashok": "unknown"
   },
   {
    "code": "IE",
@@ -279,7 +321,10 @@
    "d": 1,
    "x": 2,
    "score": 6,
-   "rank": 15
+   "rank": 15,
+   "tech": "Solar + storage",
+   "cash": "UNKNOWN",
+   "cashok": "unknown"
   },
   {
    "code": "EE",
@@ -297,7 +342,10 @@
    "d": 2,
    "x": 1,
    "score": 6,
-   "rank": 16
+   "rank": 16,
+   "tech": "Solar + storage",
+   "cash": "UNKNOWN",
+   "cashok": "unknown"
   },
   {
    "code": "AT",
@@ -315,7 +363,10 @@
    "d": 2,
    "x": 1,
    "score": 6,
-   "rank": 17
+   "rank": 17,
+   "tech": "Solar",
+   "cash": "UNKNOWN",
+   "cashok": "unknown"
   },
   {
    "code": "NL",
@@ -333,7 +384,10 @@
    "d": 1,
    "x": 2,
    "score": 6,
-   "rank": 18
+   "rank": 18,
+   "tech": "Solar + storage",
+   "cash": "UNKNOWN",
+   "cashok": "unknown"
   },
   {
    "code": "BE",
@@ -351,7 +405,10 @@
    "d": 1,
    "x": 2,
    "score": 6,
-   "rank": 19
+   "rank": 19,
+   "tech": "Storage (CRM) + solar",
+   "cash": "UNKNOWN",
+   "cashok": "unknown"
   },
   {
    "code": "DE",
@@ -369,7 +426,10 @@
    "d": 1,
    "x": 3,
    "score": 6,
-   "rank": 20
+   "rank": 20,
+   "tech": "Solar",
+   "cash": "UNKNOWN: the connection cost share is not published per MW",
+   "cashok": "unknown"
   },
   {
    "code": "FR",
@@ -387,7 +447,10 @@
    "d": 1,
    "x": 2,
    "score": 6,
-   "rank": 21
+   "rank": 21,
+   "tech": "Solar",
+   "cash": "UNKNOWN",
+   "cashok": "unknown"
   },
   {
    "code": "ME",
@@ -405,7 +468,10 @@
    "d": 1,
    "x": 1,
    "score": 6,
-   "rank": 22
+   "rank": 22,
+   "tech": "Solar",
+   "cash": "UNKNOWN",
+   "cashok": "unknown"
   },
   {
    "code": "CZ",
@@ -423,7 +489,10 @@
    "d": 1,
    "x": 1,
    "score": 4,
-   "rank": 23
+   "rank": 23,
+   "tech": "Solar",
+   "cash": "UNKNOWN",
+   "cashok": "unknown"
   },
   {
    "code": "SK",
@@ -441,7 +510,10 @@
    "d": 1,
    "x": 1,
    "score": 5,
-   "rank": 24
+   "rank": 24,
+   "tech": "Solar",
+   "cash": "UNKNOWN",
+   "cashok": "unknown"
   },
   {
    "code": "LT",
@@ -459,7 +531,10 @@
    "d": 1,
    "x": 1,
    "score": 5,
-   "rank": 25
+   "rank": 25,
+   "tech": "Solar + storage",
+   "cash": "UNKNOWN",
+   "cashok": "unknown"
   },
   {
    "code": "LV",
@@ -477,7 +552,10 @@
    "d": 1,
    "x": 1,
    "score": 5,
-   "rank": 26
+   "rank": 26,
+   "tech": "Solar + storage",
+   "cash": "UNKNOWN",
+   "cashok": "unknown"
   },
   {
    "code": "DK",
@@ -495,7 +573,10 @@
    "d": 1,
    "x": 2,
    "score": 5,
-   "rank": 27
+   "rank": 27,
+   "tech": "Solar",
+   "cash": "UNKNOWN",
+   "cashok": "unknown"
   },
   {
    "code": "NO",
@@ -513,7 +594,10 @@
    "d": 1,
    "x": 1,
    "score": 4,
-   "rank": 28
+   "rank": 28,
+   "tech": "Solar",
+   "cash": "UNKNOWN",
+   "cashok": "unknown"
   },
   {
    "code": "CH",
@@ -531,7 +615,10 @@
    "d": 1,
    "x": 1,
    "score": 4,
-   "rank": 29
+   "rank": 29,
+   "tech": "Solar",
+   "cash": "UNKNOWN",
+   "cashok": "unknown"
   },
   {
    "code": "SI",
@@ -549,7 +636,10 @@
    "d": 1,
    "x": 1,
    "score": 4,
-   "rank": 30
+   "rank": 30,
+   "tech": "Solar",
+   "cash": "UNKNOWN",
+   "cashok": "unknown"
   },
   {
    "code": "CY",
@@ -567,7 +657,10 @@
    "d": 1,
    "x": 1,
    "score": 4,
-   "rank": 31
+   "rank": 31,
+   "tech": "Solar",
+   "cash": "UNKNOWN",
+   "cashok": "unknown"
   },
   {
    "code": "MT",
@@ -585,7 +678,10 @@
    "d": 1,
    "x": 1,
    "score": 4,
-   "rank": 32
+   "rank": 32,
+   "tech": "Solar",
+   "cash": "UNKNOWN",
+   "cashok": "unknown"
   },
   {
    "code": "LU",
@@ -603,7 +699,10 @@
    "d": 1,
    "x": 1,
    "score": 4,
-   "rank": 33
+   "rank": 33,
+   "tech": "Solar",
+   "cash": "UNKNOWN",
+   "cashok": "unknown"
   },
   {
    "code": "AL",
@@ -621,7 +720,10 @@
    "d": 1,
    "x": 1,
    "score": 5,
-   "rank": 34
+   "rank": 34,
+   "tech": "Solar",
+   "cash": "UNKNOWN",
+   "cashok": "unknown"
   },
   {
    "code": "MK",
@@ -639,7 +741,10 @@
    "d": 1,
    "x": 1,
    "score": 5,
-   "rank": 35
+   "rank": 35,
+   "tech": "Solar",
+   "cash": "UNKNOWN",
+   "cashok": "unknown"
   },
   {
    "code": "XK",
@@ -657,7 +762,10 @@
    "d": 1,
    "x": 1,
    "score": 4,
-   "rank": 36
+   "rank": 36,
+   "tech": "Solar",
+   "cash": "UNKNOWN",
+   "cashok": "unknown"
   },
   {
    "code": "BA",
@@ -675,7 +783,10 @@
    "d": 1,
    "x": 1,
    "score": 4,
-   "rank": 37
+   "rank": 37,
+   "tech": "Solar + storage",
+   "cash": "UNKNOWN",
+   "cashok": "unknown"
   },
   {
    "code": "MD",
@@ -693,7 +804,10 @@
    "d": 1,
    "x": 1,
    "score": 5,
-   "rank": 38
+   "rank": 38,
+   "tech": "Solar",
+   "cash": "UNKNOWN",
+   "cashok": "unknown"
   },
   {
    "code": "UA",
@@ -711,7 +825,10 @@
    "d": 1,
    "x": 1,
    "score": 4,
-   "rank": 39
+   "rank": 39,
+   "tech": "Solar + storage",
+   "cash": "UNKNOWN",
+   "cashok": "unknown"
   }
  ]
 }
