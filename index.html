@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Europe entry screen: where a mid-size renewables IPP can get in</title>
+<style>
+  :root{--bg:#f4f6f8;--card:#fff;--ink:#1b2430;--muted:#6b7785;--line:#e2e7ec;--ok:#2f855a;--warn:#b7791f;--no:#8a94a1}
+  *{box-sizing:border-box}
+  body{margin:0;font:13px/1.42 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink)}
+  #app{display:grid;grid-template-columns:206px 1fr;min-height:100vh}
+  aside{background:#fff;border-right:1px solid var(--line);padding:16px 12px;position:sticky;top:0;height:100vh}
+  aside h1{font-size:14px;margin:0 0 2px}
+  aside .sub{font-size:10.5px;color:var(--muted);margin-bottom:14px}
+  nav button{display:block;width:100%;text-align:left;background:none;border:0;padding:8px 9px;border-radius:7px;font:inherit;color:var(--ink);cursor:pointer;margin-bottom:1px}
+  nav button:hover{background:#f0f3f6}
+  nav button.on{background:#1b2430;color:#fff}
+  nav .grp{font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:12px 0 3px;padding-left:9px}
+  main{padding:16px 20px 40px;max-width:1240px}
+  header{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:10px;gap:14px;flex-wrap:wrap}
+  header h2{margin:0;font-size:18px}
+  header .meta{font-size:11.5px;color:var(--muted)}
+  .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:10px}
+  .kpi{background:var(--card);border:1px solid var(--line);border-radius:9px;padding:9px 11px}
+  .kpi .lab{font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+  .kpi .val{font-size:19px;font-weight:650;margin:2px 0 0;line-height:1.1}
+  .kpi .sub{font-size:10.5px;color:var(--muted)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:9px;padding:12px 14px;margin-bottom:10px}
+  .card h3{margin:0 0 3px;font-size:13.5px}
+  .card p{margin:6px 0}
+  .hint{font-size:11px;color:var(--muted);margin:2px 0 8px}
+  table{width:100%;border-collapse:collapse;table-layout:fixed}
+  td,th{overflow-wrap:anywhere}
+  th{text-align:left;font-weight:600;color:var(--muted);font-size:9.5px;text-transform:uppercase;letter-spacing:.03em;border-bottom:1px solid var(--line);padding:4px 6px}
+  td{padding:3.5px 6px;border-bottom:1px solid #eef1f4;vertical-align:top;font-size:11.5px}
+  tr:last-child td{border-bottom:0}
+  .screen td{padding:3px 5px}
+  .screen .cty{font-weight:600}
+  .screen .num{font-variant-numeric:tabular-nums;font-weight:600}
+  .screen .lab{font-size:9.5px;color:var(--muted);display:block;line-height:1.25}
+  .screen .why{color:#41505f;font-size:10.5px;line-height:1.3;display:block;max-height:28px;overflow:hidden}
+  .screen .src{font-size:9.5px;color:var(--muted)}
+  .pill{display:inline-block;font-size:9.5px;font-weight:700;padding:1px 6px;border-radius:99px;letter-spacing:.04em;text-transform:uppercase}
+  .pill.enter{background:#e6f4ec;color:var(--ok)}
+  .pill.watch{background:#fdf3e2;color:var(--warn)}
+  .pill.no{background:#eef1f4;color:var(--no)}
+  .filters{display:flex;gap:6px;margin-bottom:8px}
+  .filters button{border:1px solid var(--line);background:#fff;border-radius:99px;padding:3px 10px;font:inherit;font-size:11px;cursor:pointer}
+  .filters button.on{background:#1b2430;color:#fff;border-color:#1b2430}
+  .fld{display:grid;grid-template-columns:150px 1fr;gap:8px;padding:5px 0;border-bottom:1px solid #eef1f4}
+  .fld:last-child{border-bottom:0}
+  .fld b{font-size:10px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);font-weight:700}
+  .fld span{font-size:12px}
+  .src{font-size:10px;color:var(--muted);line-height:1.45}
+  .src a{color:#3b5a7a;text-decoration:none}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  ul.list{margin:4px 0 0;padding-left:17px}
+  ul.list li{margin:4px 0}
+  .news{border-bottom:1px solid #eef1f4;padding:6px 0}
+  .news:last-child{border-bottom:0}
+  .news .d{font-size:10px;color:var(--muted)}
+  @media(max-width:900px){#app{grid-template-columns:1fr}aside{position:static;height:auto}.two{grid-template-columns:1fr}.kpis{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<div id="app">
+<aside>
+  <h1>Europe entry screen</h1>
+  <div class="sub" id="stamp"></div>
+  <nav>
+    <div class="grp">The screen</div>
+    <button data-k="screen" class="on">All 39 markets</button>
+    <button data-k="top5">Top five, how to enter</button>
+    <div class="grp">Detail</div>
+    <button data-k="greece">Greece</button>
+    <button data-k="tests">Four tests</button>
+    <button data-k="routes">Revenue routes</button>
+    <button data-k="cautions">What would kill it</button>
+    <div class="grp">Store</div>
+    <button data-k="news">News log</button>
+    <button data-k="sources">Sources</button>
+  </nav>
+</aside>
+<main>
+  <header><h2 id="title"></h2><div class="meta" id="meta"></div></header>
+  <div id="view"></div>
+</main>
+</div>
+<script>
+const S={};
+const $=s=>document.querySelector(s);
+const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+async function load(){
+  const names=["countries","facts","top5","tests","routes","breakers","news"];
+  const res=await Promise.all(names.map(n=>fetch(n+".json",{cache:"no-store"}).then(r=>r.json())));
+  names.forEach((n,i)=>S[n]=res[i]);
+  S.stamp=(S.countries.meta.updated||"").slice(0,16).replace("T"," ");
+}
+const vpill=v=>`<span class="pill ${v}">${v}</span>`;
+function screen(){
+  const rows=S.countries.countries;
+  const v=S.countries.meta.verdicts;
+  return `<div class="kpis">
+    <div class="kpi"><div class="lab">Markets screened</div><div class="val">${rows.length}</div><div class="sub">EU-27 plus UK, Norway, Switzerland, Western Balkans, Moldova, Ukraine, Turkey</div></div>
+    <div class="kpi"><div class="lab">Enter</div><div class="val" style="color:#2f855a">${v.enter||0}</div><div class="sub">Spain, Greece, Poland</div></div>
+    <div class="kpi"><div class="lab">Watch</div><div class="val" style="color:#b7791f">${v.watch||0}</div><div class="sub">One of the two conditions is missing</div></div>
+    <div class="kpi"><div class="lab">No</div><div class="val">${v.no||0}</div><div class="sub">Closed, too small, or merchant-only</div></div>
+  </div>
+  <div class="card">
+    <h3>Every market, ranked, with the one number that decides it</h3>
+    <div class="hint">${esc(S.countries.meta.rule)} The buyer's ticket is 30 to 100 MW, and the top five are tested against it with evidence of trades at that size. Click a row for the detail.</div>
+    <div class="filters" id="filters">
+      <button data-f="all" class="on">All</button><button data-f="enter">Enter</button><button data-f="watch">Watch</button><button data-f="no">No</button>
+    </div>
+    <table class="screen"><thead><tr>
+      <th style="width:3%">#</th><th style="width:17%">Market</th><th style="width:7%">Verdict</th>
+      <th style="width:20%">The number</th><th style="width:34%">What it means</th><th style="width:19%">Source, date</th>
+    </tr></thead><tbody id="rows">
+    ${rows.map(r=>`<tr data-v="${r.verdict}" data-c="${r.code}">
+      <td class="src">${r.rank}</td>
+      <td><span class="cty">${esc(r.name)}</span><span class="lab">${esc(r.region)}</span></td>
+      <td>${vpill(r.verdict)}</td>
+      <td><span class="num">${esc(r.num)}</span><span class="lab">${esc(r.numlab)}</span></td>
+      <td><span class="why">${esc(r.why)}</span></td>
+      <td><span class="src">${esc(r.src)}<br>${esc(r.date)}</span></td>
+    </tr>`).join("")}
+    </tbody></table>
+  </div>`;
+}
+function top5(){
+  return S.top5.top.map(t=>`<div class="card">
+    <h3>${t.rank}. ${esc(t.name)} ${vpill(t.verdict)}</h3>
+    <div class="hint">${esc(t.product)}</div>
+    <div class="fld"><b>Ticket: 30 to 100 MW</b><span>${esc(t.ticket)}</span></div>
+    <div class="fld"><b>Scarce asset and cost</b><span>${esc(t.scarce)}</span></div>
+    <div class="fld"><b>Who holds it, who decides</b><span>${esc(t.who)}</span></div>
+    <div class="fld"><b>Offtake</b><span>${esc(t.offtake)}</span></div>
+    <div class="fld"><b>Entry cost before capex</b><span>${esc(t.entrycost)}</span></div>
+    <div class="fld"><b>Timeline</b><span>${esc(t.timeline)}</span></div>
+    <div class="fld"><b>The one thing that kills it</b><span>${esc(t.killer)}</span></div>
+  </div>`).join("")+`<div class="card"><h3>The two that just miss</h3>
+    ${S.top5.near.map(n=>`<p><b>${esc(n.name)}.</b> ${esc(n.why)}</p>`).join("")}
+    <p class="hint">Everything else is in the screen. The full reasoning for Spain and Poland sits in their own stores from this conversation.</p></div>`;
+}
+function facts(code){
+  const f=S.facts.facts.filter(x=>x.code===code);
+  return `<table><thead><tr><th style="width:34%">Figure</th><th style="width:18%">Value</th><th style="width:12%">Period</th><th style="width:36%">Publisher</th></tr></thead><tbody>
+  ${f.map(x=>`<tr><td>${esc(x.metric)}</td><td><b>${esc(x.value)}</b> <span class="hint">${esc(x.unit)}</span></td><td class="src">${esc(x.period)}</td><td class="src"><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.publisher)}</a><br>${esc(x.checked)}</td></tr>`).join("")}
+  </tbody></table>`;
+}
+function greece(){
+  const t=S.top5.top.find(x=>x.code==="GR");
+  return `<div class="card"><h3>Greece: the one new pass</h3>
+    <div class="fld"><b>Product</b><span>${esc(t.product)}</span></div>
+    <div class="fld"><b>Scarce asset</b><span>${esc(t.scarce)}</span></div>
+    <div class="fld"><b>Who decides</b><span>${esc(t.who)}</span></div>
+    <div class="fld"><b>Offtake</b><span>${esc(t.offtake)}</span></div>
+    <div class="fld"><b>Entry cost</b><span>${esc(t.entrycost)}</span></div>
+    <div class="fld"><b>Timeline</b><span>${esc(t.timeline)}</span></div>
+    <div class="fld"><b>Killer</b><span>${esc(t.killer)}</span></div></div>
+    <div class="card"><h3>Every Greek figure in the store</h3><div class="hint">Publisher, URL and check date on each row.</div>${facts("GR")}</div>`;
+}
+function tests(){
+  return `<div class="card"><h3>Four tests, five countries</h3><div class="hint">The same four tests used for Spain and Poland. Each cell is the evidence, the verdict line is the comparison.</div>
+  ${S.tests.tests.map(t=>`<div class="news"><h3 style="font-size:13px;margin:0 0 4px">${esc(t.test)}</h3>
+    <div class="fld"><b>Spain</b><span>${esc(t.es)}</span></div>
+    <div class="fld"><b>Poland</b><span>${esc(t.pl)}</span></div>
+    <div class="fld"><b>Greece</b><span>${esc(t.gr)}</span></div>
+    <div class="fld"><b>Italy</b><span>${esc(t.it)}</span></div>
+    <div class="fld"><b>Portugal</b><span>${esc(t.pt)}</span></div>
+    <p class="hint" style="margin-top:6px"><b>Read:</b> ${esc(t.verdict)}</p></div>`).join("")}</div>`;
+}
+function routes(){
+  return `<div class="card"><h3>Revenue routes open to a new project</h3><div class="hint">What each pays, who can take it, and where it stands today.</div>
+  <table><thead><tr><th style="width:9%">Market</th><th style="width:20%">Route</th><th style="width:27%">What it pays</th><th style="width:22%">Who can take it</th><th style="width:22%">Read</th></tr></thead><tbody>
+  ${S.routes.routes.map(r=>`<tr><td><b>${esc(r.code)}</b></td><td>${esc(r.route)}</td><td>${esc(r.pays)}</td><td class="src">${esc(r.who)}<br>${esc(r.status)}</td><td class="src">${esc(r.read)}</td></tr>`).join("")}
+  </tbody></table></div>`;
+}
+function cautions(){
+  return `<div class="card"><h3>What would kill each case</h3><div class="hint">Named as risks, with the evidence behind each, not buried.</div>
+  ${S.breakers.breakers.map(b=>`<div class="news"><b>${esc(b.code)}: ${esc(b.risk)}</b><p style="margin:3px 0">${esc(b.effect)}</p><div class="src">${esc(b.evidence)}</div></div>`).join("")}</div>`;
+}
+function news(){
+  return `<div class="card"><h3>News log</h3><div class="hint">Newest first. Each item says what happened and why it changes the read.</div>
+  ${S.news.news.map(n=>`<div class="news"><div class="d">${esc(n.date)} · ${esc(n.code)}</div><b>${esc(n.head)}</b><p style="margin:2px 0">${esc(n.why)}</p></div>`).join("")}</div>`;
+}
+function sources(){
+  const byP={};
+  S.facts.facts.forEach(f=>{(byP[f.publisher]=byP[f.publisher]||[]).push(f)});
+  const keys=Object.keys(byP).sort();
+  return `<div class="card"><h3>Every source in the store</h3><div class="hint">${S.facts.facts.length} figures from ${keys.length} publishers. All checked on 14 December 2026.</div>
+  <table><thead><tr><th style="width:32%">Publisher</th><th style="width:52%">Figures</th><th style="width:16%">Link</th></tr></thead><tbody>
+  ${keys.map(k=>`<tr><td>${esc(k)}</td><td class="src">${byP[k].map(f=>esc(f.metric)).join("; ")}</td><td class="src"><a href="${esc(byP[k][0].url)}" target="_blank" rel="noopener">open</a></td></tr>`).join("")}
+  </tbody></table></div>
+  <div class="card"><h3>How the store is built</h3>
+  <ul class="list">
+    <li><b>countries.json</b>: one row per market, the decisive number, its source and date, a verdict, and four scores from 1 to 3.</li>
+    <li><b>facts.json</b>: one row per published figure. Publisher, URL, check date. No row is our own sum or estimate.</li>
+    <li><b>top5.json</b>: the five entry plans, seven fields each.</li>
+    <li><b>tests.json, routes.json, breakers.json, news.json</b>: the four tests, the revenue routes, the risks and the news log.</li>
+  </ul></div>`;
+}
+const VIEWS={screen,top5,greece,tests,routes,cautions,news,sources};
+const TITLES={screen:["All 39 markets","The verdict table, one line each"],top5:["Top five, how to enter","Product, scarce asset, offtake, entry cost, timeline, killer"],greece:["Greece","The one new pass, in full"],tests:["Four tests","Revenue, connection, permitting, exit"],routes:["Revenue routes","What each one pays and who can take it"],cautions:["What would kill it","The risks, with evidence"],news:["News log","What changed the read"],sources:["Sources","Publisher, figure, link"]};
+function go(k){
+  document.querySelectorAll("nav button").forEach(b=>b.classList.toggle("on",b.dataset.k===k));
+  $("#title").textContent=TITLES[k][0];
+  $("#meta").textContent=TITLES[k][1]+" · checked "+S.stamp;
+  $("#view").innerHTML=VIEWS[k]();
+  const f=$("#filters");
+  if(f){f.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
+    f.querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===b));
+    const v=b.dataset.f;document.querySelectorAll("#rows tr").forEach(tr=>{tr.style.display=(v==="all"||tr.dataset.v===v)?"":"none"});});}
+}
+function boot(){
+  document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>go(b.dataset.k));
+  go("screen");
+}
+load().then(boot).catch(e=>{$("#view").innerHTML='<div class="card">Could not load the store: '+esc(e.message)+'</div>';});
+</script>
+</body>
+</html>
