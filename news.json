@@ -1,0 +1,67 @@
+{
+ "meta": {
+  "updated": "2026-12-14T08:35:00+02:00"
+ },
+ "news": [
+  {
+   "date": "2026-12-13",
+   "code": "HU",
+   "head": "Hungary awarded 253.9 MVA of the 702 MVA offered in its wind and storage grid tender",
+   "why": "The state now sells grid capacity by tender. Only 36% found a buyer, which is a verdict on the economics, not on demand."
+  },
+  {
+   "date": "2026-12-07",
+   "code": "CZ",
+   "head": "Czechia cancelled its 2026 wind support auction on cost grounds",
+   "why": "Three years of annual rounds ended with the ministry deciding wind is too expensive. No support route is open in 2027."
+  },
+  {
+   "date": "2026-12-02",
+   "code": "HR",
+   "head": "Croatia's transmission queue reached about 8 GW, with 6 GW of solar and wind",
+   "why": "Against a system of roughly 4 GW peak, the queue is the entry barrier."
+  },
+  {
+   "date": "2026-11-26",
+   "code": "EE",
+   "head": "Estonia's sixth renewable auction cleared 830 GWh at EUR 24.18-42.80/MWh",
+   "why": "The last subsidised onshore round, at prices that leave no development margin."
+  },
+  {
+   "date": "2026-11-24",
+   "code": "IT",
+   "head": "Terna's second MACSE auction awarded 16 GWh at 12% below the first",
+   "why": "Bids were nearly three times the volume. The storage contract is real and its price is falling."
+  },
+  {
+   "date": "2026-11-19",
+   "code": "PT",
+   "head": "Portugal pre-notified its capacity mechanism to the European Commission",
+   "why": "The one instrument that would turn battery revenue into a fixed payment, now in Brussels' hands."
+  },
+  {
+   "date": "2026-11-13",
+   "code": "GR",
+   "head": "Greece allocated 4.7 GW of merchant battery connections from 831 applications",
+   "why": "The grid gate for storage has just been closed once. The next window is the one to watch."
+  },
+  {
+   "date": "2026-10-23",
+   "code": "PT",
+   "head": "Portugal opened 750 MVA of standalone storage capacity and 300 MVA for plants",
+   "why": "The only route into Portuguese generation, because merchant requests have been suspended since 2020."
+  },
+  {
+   "date": "2026-10-05",
+   "code": "BG",
+   "head": "Renalfa and Eurowind commissioned Tenevo: 242 MWp of solar with 311 MW / 773 MWh of batteries",
+   "why": "Bulgaria's hybrid model works, but 88% of published substations take no new generation."
+  },
+  {
+   "date": "2026-09-23",
+   "code": "RS",
+   "head": "Serbia's third renewables auction still had no date",
+   "why": "The second round cleared at EUR 50.9-59/MWh and the pipeline needs the third to move."
+  }
+ ]
+}
