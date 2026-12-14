@@ -1,0 +1,71 @@
+{
+ "meta": {
+  "updated": "2026-12-14T08:35:00+02:00"
+ },
+ "routes": [
+  {
+   "code": "GR",
+   "route": "Storage CfD (two-way, 10 years, EUR/MW/yr)",
+   "pays": "An annual payment per MW against a reference revenue; ceiling EUR 145,000/MW/yr in the 2025 round.",
+   "who": "Standalone storage that won a RAAEY auction; 888.21 MW awarded across three rounds.",
+   "status": "Rounds run 2023, 2024 and 2025; the next wave of 4.7 GW is merchant, with no support.",
+   "read": "The route that made the first 900 MW bankable, and it is closed to new capacity."
+  },
+  {
+   "code": "GR",
+   "route": "Merchant battery stack",
+   "pays": "Day-ahead, intraday and balancing; DAPEEP models EUR 157,057/MW/yr for a two-hour unit in 2026.",
+   "who": "Any battery with a connection; 4.7 GW selected in November 2026.",
+   "status": "Open, and the reason the 4.7 GW list was oversubscribed.",
+   "read": "The live route, and the one that depends on spreads holding."
+  },
+  {
+   "code": "GR",
+   "route": "Apollo programme (wind, and solar with storage)",
+   "pays": "Operating aid against a ceiling of EUR 75/MWh for wind.",
+   "who": "Wind and solar-plus-storage bidders in the 2026 round.",
+   "status": "First round ran in 2026 with thin participation: 13 wind bids for 385 MW and three solar bids.",
+   "read": "Pays below the day-ahead average of EUR 106.68/MWh, so it is a hedge, not a premium."
+  },
+  {
+   "code": "GR",
+   "route": "Corporate PPA",
+   "pays": "A bilateral price for 10 years or more; METLEN signed a ten-year deal with Coca-Cola Tria Epsilon in September 2026.",
+   "who": "Any generator with a creditworthy offtaker.",
+   "status": "One of the fastest growing PPA markets in Europe.",
+   "read": "The route that turns a merchant battery or solar farm into a financed asset."
+  },
+  {
+   "code": "IT",
+   "route": "MACSE capacity contract (15 years)",
+   "pays": "A per MWh-year payment for available storage capacity.",
+   "who": "Storage that wins a Terna auction; 16 GWh awarded in the second round on 24 November 2026.",
+   "status": "Two auctions done; clearing 12% lower than the first.",
+   "read": "A real contract whose price is falling with each round."
+  },
+  {
+   "code": "PT",
+   "route": "Grid capacity auction (title only)",
+   "pays": "Nothing; it confers the right to connect, and the bid is for the title.",
+   "who": "Storage and hybrid projects in nine 400 kV lots.",
+   "status": "Opened 23 October 2026: 750 MVA standalone, 300 MVA with plants.",
+   "read": "Access, not revenue. The revenue case still has to be merchant."
+  },
+  {
+   "code": "ES",
+   "route": "Capacity market (pending)",
+   "pays": "A per MW-year payment for firm capacity once the mechanism is called.",
+   "who": "New build must be renewable, storage or demand.",
+   "status": "No convocatoria published; transitional one-year auctions are possible first.",
+   "read": "The upside that is not yet bankable."
+  },
+  {
+   "code": "PL",
+   "route": "Corporate PPA and RES auction",
+   "pays": "A bilateral price, or an auction strike; 2026 solar cleared at PLN 180-327.77 against a PLN 389 reference.",
+   "who": "Any generator with a connection and a creditworthy offtaker.",
+   "status": "83 corporate PPAs signed; third-largest PPA market in Europe in 2025.",
+   "read": "The route that actually finances a Polish project."
+  }
+ ]
+}
