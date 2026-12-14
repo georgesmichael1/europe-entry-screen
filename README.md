@@ -14,6 +14,22 @@ Which European markets a mid-size IPP can actually enter, ranked, with the one n
 
 Each country is scored 1 to 3 on four tests: revenue per MWh (r), connection right (k), development and permitting (d), exit and finance (x). The scores are our judgement, applied to the sourced facts in `facts.json`; they are not published figures and they are not presented as such.
 
+## The ticket
+
+The buyer is a single asset or a small cluster of 30 to 100 MW, not a platform. Each of the five passes that test on evidence, not on arithmetic:
+
+- **Spain**: X-ELIO sold a 50 MW plant in Almeria to Tion Renewables, and the ready-to-build price is quoted per MWp from a marketplace of projects this size.
+- **Poland**: PNE sold a 40 MW solar project to ORLEN in January 2026 to supply the Plock refinery.
+- **Greece**: CLARITAS sold a 16.5 MW project to Green Line in July 2026, and Elsewedy's own unit is 50 MW.
+- **Italy**: Undo Group bought a 50 MWp portfolio from AlpiCapital in July 2026, 40 MWp operating and 10 MWp ready to build.
+- **Portugal**: the auction sets a 50 MVA minimum and a 200 MVA maximum per bidder, with four hours of duration.
+
+A market that only works at platform scale was not going to make the five, and none of the twenty-eight no markets changes verdict because of the ticket size: they fail on the grid, the offtake or the price before size comes into it.
+
+## The cash test
+
+Cheap is part of the ranking, not an afterthought. For a 50 MW ticket, the cash needed to hold a grid and land position before any equipment is roughly EUR 2.0m in Spain (capacity reservation charge at the EUR 40,000/MW reference), PLN 1.5m in Poland (PLN 30/kW deposit), about EUR 2.4m in Greece (producer certificate plus connection offer guarantees), EUR 4.0m to 8.3m in Italy (ready-to-build purchase), and EUR 500,000 in Portugal (provisional auction bond). Four of the five can be entered on milestones; Italy cannot, because the price buys the authorisation.
+
 ## The result
 
 39 markets screened. Three pass: **Spain, Greece, Poland**. Eight are on watch: Italy, Portugal, Serbia, Romania, Turkey, Sweden, Finland, United Kingdom. Twenty-eight are a no.
