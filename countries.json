@@ -29,7 +29,7 @@
    "score": 11,
    "rank": 1,
    "tech": "Solar + storage",
-   "cash": "Accruing monthly: EUR 167,000 a month at the EUR 40,000/MW reference for 50 MW, EUR 2.0m cumulative at 12 months (SOURCED)",
+   "cash": "Published: EUR 40,000/MW reference for the capacity reservation charge (Latham & Watkins on RDL 7/2026, 11 May 2026). CALCULATED 50 MW x EUR 40/kW = EUR 2.0m over the permit life, accruing monthly",
    "cashok": "pass at signature, fail by month 12"
   },
   {
@@ -50,8 +50,8 @@
    "score": 9,
    "rank": 2,
    "tech": "Standalone storage + solar",
-   "cash": "UNKNOWN: the connection works under the grid connection agreement are not published per MW",
-   "cashok": "unknown"
+   "cash": "Not published per MW. The document is the connection terms offer from IPTO. Published guarantees, excluded from the cap by his rule: EUR 35,000/MW producer certificate and 30% of EUR 42/kW connection offer guarantee (MitOS, 20 Oct 2026)",
+   "cashok": "not published"
   },
   {
    "code": "PL",
@@ -71,7 +71,7 @@
    "score": 9,
    "rank": 3,
    "tech": "Solar + storage",
-   "cash": "PLN 3.0m at 50 MW, about EUR 704,000, advance payment towards the connection fee (SOURCED)",
+   "cash": "Published: PLN 60/kW advance payment towards the connection fee, cap PLN 6m (CMS on the 13 March 2026 act). CALCULATED 50 MW x PLN 60/kW = PLN 3.0m; the euro figure needs an FX rate that is not sourced here",
    "cashok": "fail"
   },
   {
@@ -92,8 +92,8 @@
    "score": 9,
    "rank": 4,
    "tech": "Storage (MACSE) + solar",
-   "cash": "UNKNOWN for the connection; the asset itself is EUR 4.0m-8.3m at 50 MWp (SOURCED)",
-   "cashok": "unknown"
+   "cash": "Published: EUR 80,000-166,000/MWp for authorised solar, average EUR 123,400/MWp (nTeaser, Q2 2026). CALCULATED 50 MWp x that range = EUR 4.0m-8.3m. Connection cash not published; the document is Terna's connection cost estimate",
+   "cashok": "not published"
   },
   {
    "code": "PT",
@@ -113,8 +113,8 @@
    "score": 7,
    "rank": 5,
    "tech": "Standalone storage",
-   "cash": "UNKNOWN: the EUR 500,000 bond is a guarantee, not cash (SOURCED); the cash element is the unpublished auction price",
-   "cashok": "unknown"
+   "cash": "Published: EUR 500,000 provisional bond per application and EUR 10,000 per MVA definitive bond (CS Associados, 30 Oct 2026). Both are guarantees, so neither counts. Cash for the title is not published; the document is the Programa do Procedimento",
+   "cashok": "not published"
   },
   {
    "code": "RS",
@@ -134,8 +134,8 @@
    "score": 7,
    "rank": 6,
    "tech": "Solar + storage",
-   "cash": "UNKNOWN",
-   "cashok": "unknown"
+   "cash": "Not published. The document is the connection agreement with EMS",
+   "cashok": "not published"
   },
   {
    "code": "RO",
@@ -155,8 +155,8 @@
    "score": 7,
    "rank": 7,
    "tech": "Solar + storage",
-   "cash": "UNKNOWN: the grid auction starting price is EUR 136,000-719,000/MW, cash, but only for capacity from 2032 (SOURCED)",
-   "cashok": "unknown"
+   "cash": "Published: EUR 136,000-719,000/MW starting price, capacity from 2032 (Transelectrica, Nov 2026). No published figure for earlier years because none was offered",
+   "cashok": "not published"
   },
   {
    "code": "TR",
@@ -176,8 +176,8 @@
    "score": 7,
    "rank": 8,
    "tech": "Solar",
-   "cash": "UNKNOWN",
-   "cashok": "unknown"
+   "cash": "Not published. The document is the connection agreement with TEIAS",
+   "cashok": "not published"
   },
   {
    "code": "SE",
@@ -197,8 +197,8 @@
    "score": 7,
    "rank": 9,
    "tech": "Solar + storage",
-   "cash": "UNKNOWN",
-   "cashok": "unknown"
+   "cash": "Not published. The document is the connection agreement with the network operator",
+   "cashok": "not published"
   },
   {
    "code": "FI",
@@ -218,8 +218,8 @@
    "score": 7,
    "rank": 10,
    "tech": "Solar + storage",
-   "cash": "UNKNOWN",
-   "cashok": "unknown"
+   "cash": "Not published. The document is the connection agreement with the network operator",
+   "cashok": "not published"
   },
   {
    "code": "UK",
@@ -239,8 +239,8 @@
    "score": 7,
    "rank": 11,
    "tech": "Solar + storage",
-   "cash": "UNKNOWN",
-   "cashok": "unknown"
+   "cash": "Not published. The document is the connection agreement with NESO",
+   "cashok": "not published"
   },
   {
    "code": "BG",
@@ -260,8 +260,8 @@
    "score": 6,
    "rank": 12,
    "tech": "Solar + storage",
-   "cash": "UNKNOWN: the ESO connection fee is not published per MW",
-   "cashok": "unknown"
+   "cash": "Not published per MW. The document is the ESO connection agreement and its tariff",
+   "cashok": "not published"
   },
   {
    "code": "HR",
@@ -281,8 +281,8 @@
    "score": 6,
    "rank": 13,
    "tech": "Solar + storage",
-   "cash": "UNKNOWN",
-   "cashok": "unknown"
+   "cash": "Not published. The document is the connection agreement with HOPS or HEP ODS",
+   "cashok": "not published"
   },
   {
    "code": "HU",
@@ -302,8 +302,8 @@
    "score": 6,
    "rank": 14,
    "tech": "Storage (grid tender) + solar",
-   "cash": "UNKNOWN",
-   "cashok": "unknown"
+   "cash": "Not published as a fee; capacity is allocated by tender (MEKH, 13 Dec 2026)",
+   "cashok": "not published"
   },
   {
    "code": "IE",
@@ -323,8 +323,8 @@
    "score": 6,
    "rank": 15,
    "tech": "Solar + storage",
-   "cash": "UNKNOWN",
-   "cashok": "unknown"
+   "cash": "Not published. The document is the connection agreement with EirGrid",
+   "cashok": "not published"
   },
   {
    "code": "EE",
@@ -344,8 +344,8 @@
    "score": 6,
    "rank": 16,
    "tech": "Solar + storage",
-   "cash": "UNKNOWN",
-   "cashok": "unknown"
+   "cash": "Not published. The document is the connection agreement with Elering",
+   "cashok": "not published"
   },
   {
    "code": "AT",
@@ -365,8 +365,8 @@
    "score": 6,
    "rank": 17,
    "tech": "Solar",
-   "cash": "UNKNOWN",
-   "cashok": "unknown"
+   "cash": "Not published. The document is the connection agreement with the national operator",
+   "cashok": "not published"
   },
   {
    "code": "NL",
@@ -386,8 +386,8 @@
    "score": 6,
    "rank": 18,
    "tech": "Solar + storage",
-   "cash": "UNKNOWN",
-   "cashok": "unknown"
+   "cash": "Not published. The document is the transport agreement with TenneT or the regional operator",
+   "cashok": "not published"
   },
   {
    "code": "BE",
@@ -407,8 +407,8 @@
    "score": 6,
    "rank": 19,
    "tech": "Storage (CRM) + solar",
-   "cash": "UNKNOWN",
-   "cashok": "unknown"
+   "cash": "Not published. The document is the connection agreement with Elia",
+   "cashok": "not published"
   },
   {
    "code": "DE",
@@ -428,8 +428,8 @@
    "score": 6,
    "rank": 20,
    "tech": "Solar",
-   "cash": "UNKNOWN: the connection cost share is not published per MW",
-   "cashok": "unknown"
+   "cash": "Not published per MW. The document is the network operator's connection cost calculation",
+   "cashok": "not published"
   },
   {
    "code": "FR",
@@ -449,8 +449,8 @@
    "score": 6,
    "rank": 21,
    "tech": "Solar",
-   "cash": "UNKNOWN",
-   "cashok": "unknown"
+   "cash": "Not published. The document is the connection agreement with the national operator",
+   "cashok": "not published"
   },
   {
    "code": "ME",
@@ -470,8 +470,8 @@
    "score": 6,
    "rank": 22,
    "tech": "Solar",
-   "cash": "UNKNOWN",
-   "cashok": "unknown"
+   "cash": "Not published. The document is the connection agreement with CGES",
+   "cashok": "not published"
   },
   {
    "code": "CZ",
@@ -491,8 +491,8 @@
    "score": 4,
    "rank": 23,
    "tech": "Solar",
-   "cash": "UNKNOWN",
-   "cashok": "unknown"
+   "cash": "Not published. The document is the connection agreement with the national operator",
+   "cashok": "not published"
   },
   {
    "code": "SK",
@@ -512,8 +512,8 @@
    "score": 5,
    "rank": 24,
    "tech": "Solar",
-   "cash": "UNKNOWN",
-   "cashok": "unknown"
+   "cash": "Not published. The document is the connection agreement with the national operator",
+   "cashok": "not published"
   },
   {
    "code": "LT",
@@ -533,8 +533,8 @@
    "score": 5,
    "rank": 25,
    "tech": "Solar + storage",
-   "cash": "UNKNOWN",
-   "cashok": "unknown"
+   "cash": "Not published. The document is the connection agreement with Litgrid",
+   "cashok": "not published"
   },
   {
    "code": "LV",
@@ -554,8 +554,8 @@
    "score": 5,
    "rank": 26,
    "tech": "Solar + storage",
-   "cash": "UNKNOWN",
-   "cashok": "unknown"
+   "cash": "Not published. The document is the connection agreement with AST",
+   "cashok": "not published"
   },
   {
    "code": "DK",
@@ -617,8 +617,8 @@
    "score": 4,
    "rank": 29,
    "tech": "Solar",
-   "cash": "UNKNOWN",
-   "cashok": "unknown"
+   "cash": "Not published. The document is the connection agreement with the national operator",
+   "cashok": "not published"
   },
   {
    "code": "SI",
@@ -638,8 +638,8 @@
    "score": 4,
    "rank": 30,
    "tech": "Solar",
-   "cash": "UNKNOWN",
-   "cashok": "unknown"
+   "cash": "Not published. The document is the connection agreement with the national operator",
+   "cashok": "not published"
   },
   {
    "code": "CY",
@@ -659,8 +659,8 @@
    "score": 4,
    "rank": 31,
    "tech": "Solar",
-   "cash": "UNKNOWN",
-   "cashok": "unknown"
+   "cash": "Not published. The document is the connection agreement with the national operator",
+   "cashok": "not published"
   },
   {
    "code": "MT",
@@ -680,8 +680,8 @@
    "score": 4,
    "rank": 32,
    "tech": "Solar",
-   "cash": "UNKNOWN",
-   "cashok": "unknown"
+   "cash": "Not published. The document is the connection agreement with the national operator",
+   "cashok": "not published"
   },
   {
    "code": "LU",
@@ -701,8 +701,8 @@
    "score": 4,
    "rank": 33,
    "tech": "Solar",
-   "cash": "UNKNOWN",
-   "cashok": "unknown"
+   "cash": "Not published. The document is the connection agreement with the national operator",
+   "cashok": "not published"
   },
   {
    "code": "AL",
@@ -722,8 +722,8 @@
    "score": 5,
    "rank": 34,
    "tech": "Solar",
-   "cash": "UNKNOWN",
-   "cashok": "unknown"
+   "cash": "Not published. The document is the connection agreement with OST",
+   "cashok": "not published"
   },
   {
    "code": "MK",
@@ -743,8 +743,8 @@
    "score": 5,
    "rank": 35,
    "tech": "Solar",
-   "cash": "UNKNOWN",
-   "cashok": "unknown"
+   "cash": "Not published. The document is the connection agreement with MEPSO",
+   "cashok": "not published"
   },
   {
    "code": "XK",
@@ -764,8 +764,8 @@
    "score": 4,
    "rank": 36,
    "tech": "Solar",
-   "cash": "UNKNOWN",
-   "cashok": "unknown"
+   "cash": "Not published. The document is the connection agreement with KOSTT",
+   "cashok": "not published"
   },
   {
    "code": "BA",
@@ -785,8 +785,8 @@
    "score": 4,
    "rank": 37,
    "tech": "Solar + storage",
-   "cash": "UNKNOWN",
-   "cashok": "unknown"
+   "cash": "Not published. The document is the connection agreement with the entity TSO",
+   "cashok": "not published"
   },
   {
    "code": "MD",
@@ -806,8 +806,8 @@
    "score": 5,
    "rank": 38,
    "tech": "Solar",
-   "cash": "UNKNOWN",
-   "cashok": "unknown"
+   "cash": "Not published. The document is the connection agreement with Moldelectrica",
+   "cashok": "not published"
   },
   {
    "code": "UA",
@@ -827,8 +827,8 @@
    "score": 4,
    "rank": 39,
    "tech": "Solar + storage",
-   "cash": "UNKNOWN",
-   "cashok": "unknown"
+   "cash": "Not published. The document is the connection agreement with Ukrenergo",
+   "cashok": "not published"
   }
  ]
 }
