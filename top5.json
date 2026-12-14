@@ -1,0 +1,89 @@
+{
+ "meta": {
+  "updated": "2026-12-14T08:35:00+02:00"
+ },
+ "top": [
+  {
+   "rank": 1,
+   "code": "ES",
+   "name": "Spain",
+   "verdict": "enter",
+   "ticket": "A 50 MW ready-to-build solar plant is a standard trade: X-ELIO sold a 50 MW plant in Almeria to Tion Renewables, and nTeaser quotes prices per MWp from a marketplace of projects this size. Grid positions of 30 to 100 MW exist on distribution networks, and a 50 MW PPA is small but placeable.",
+   "product": "Ready-to-build solar with a co-located battery, or onshore wind. Buying RTB is cheaper than developing from zero at current prices.",
+   "scarce": "The access and connection permit, now priced in the secondary market: ready-to-build solar trades at EUR 38,000/MWp, down from EUR 120,500/MWp two years ago.",
+   "who": "Sellers are developers and funds holding the 87.1 GW of permitted generation and storage in Red Electrica's register. The capacity market call is decided by MITECO and CNMC; nothing is published yet.",
+   "offtake": "Merchant day-ahead plus a corporate PPA. The capacity market is the upside and is not yet available: no convocatoria exists, and the first award may be a one-year transitional auction.",
+   "entrycost": "About EUR 38m per GW of RTB solar, before any battery capex. The battery is the expensive half and is why the case needs the capacity payment.",
+   "timeline": "6 to 12 months to close an RTB purchase, 18 to 24 months to build. Capacity revenue depends on a resolution that has not been published.",
+   "killer": "A low firmness coefficient for solar hybrids. If a solar-plus-battery bids worse than a plain battery, the Spanish product is a battery with a solar farm attached, and the solar half is worth less than it cost."
+  },
+  {
+   "rank": 2,
+   "code": "PL",
+   "name": "Poland",
+   "verdict": "enter",
+   "ticket": "A 40 MW solar project is the observed unit: PNE sold one to ORLEN in January 2026 to supply the Plock refinery. Wind farms of 30 to 100 MW are the Polish norm, the deposit is priced per kW so small tickets cost proportionally less, and a corporate PPA at 40 to 80 MW is a normal contract.",
+   "product": "Wind-led portfolio with solar plus storage as the second string. Originate or buy early-stage wind, take connection conditions while they are being reissued.",
+   "scarce": "Connection conditions and a bankable wind site. The deposit is PLN 30/kW for the first 100 MW and conditions last one year, so the scarce good is the site and the PPA, not the grid.",
+   "who": "PSE issues conditions, URE runs the auctions, and the corporate offtakers are the large industrials and retailers behind 83 signed PPAs.",
+   "offtake": "Corporate PPA, the third-largest market in Europe in 2025, with the RES auction as a hedge. Solar capture is 0.60 of baseload against wind at 0.94, so the PPA is what makes a project financeable.",
+   "entrycost": "PLN 30/kW on the first 100 MW of connection, about EUR 7,000/MW, plus development and grid works. The 2026 auction cleared solar at PLN 180-327.77/MWh against a PLN 389 reference.",
+   "timeline": "Connection conditions in months, permitting 2 to 3 years, COD 2028-2029.",
+   "killer": "The grid act succeeds too well. If the 80 GW released becomes 80 GW of buildable projects, development margin compresses and RTB values fall toward what buyers already pay."
+  },
+  {
+   "rank": 3,
+   "code": "GR",
+   "name": "Greece",
+   "verdict": "enter",
+   "ticket": "The Greek market already trades at this size: CLARITAS sold a 16.5 MW project to Green Line in July 2026, and Elsewedy's own unit is 50 MW / 100 MWh. The 4.7 GW merchant list is made of units in this range, and DAPEEP models revenue per MW, so the economics scale down cleanly.",
+   "product": "Standalone four-hour batteries, 50 to 100 MW units, with solar as the co-located second string. Elsewedy already owns a 50 MW / 100 MWh unit at Oinofyta.",
+   "scarce": "Grid connection for storage. The state allocated 4.7 GW of merchant battery connections in November 2026 from 831 applications, so the queue is the gate and it has just been cleared once.",
+   "who": "RAAEY runs the storage auctions and the licensing; IPTO (ADMIE) issues connection terms; DAPEEP settles the CfD and publishes the revenue study. The 900 MW already supported is the incumbents' base.",
+   "offtake": "Merchant across day-ahead, intraday and balancing, modelled by DAPEEP at EUR 157,057/MW/yr for a two-hour unit in 2026. A ten-year two-way CfD in EUR/MW/yr is available through RAAEY auctions, ceiling EUR 145,000/MW/yr in 2025. Corporate PPAs are growing fast.",
+   "entrycost": "EUR 515,000/MW all-in for the largest Greek battery: METLEN and Karatzis built 330 MW for EUR 170m in six months, with EUR 33m of sponsor equity, EUR 56m of bank debt and EUR 81m of EU recovery money. That grant window closes.",
+   "timeline": "12 months from producer-certificate application to operating licence inside an acceleration area under Law 5299/2026, six months to build a battery, so COD 2028 for a project started in 2027.",
+   "killer": "The spread closes. Curtailment rose 20.6% in H1 2026 and midday prices already clear near zero, so if balancing revenue falls toward the CfD reference, a merchant battery earns its contract and nothing more."
+  },
+  {
+   "rank": 4,
+   "code": "IT",
+   "name": "Italy",
+   "verdict": "watch",
+   "ticket": "Undo Group bought a 50 MWp Italian portfolio from AlpiCapital in July 2026, 40 MWp operating and 10 MWp ready to build, which is the ticket in one transaction. Authorisations of 30 to 100 MW are the tradable unit; MACSE favours larger batteries but 50 to 100 MW participates.",
+   "product": "Buy authorised or ready-to-build solar with a battery, and take a MACSE contract. Do not try to originate the connection.",
+   "scarce": "Authorisation plus connection: 595 GW of requests sit in Terna's register, 253.6 GW of it standalone storage. The scarce asset is a project that has already cleared both, and it trades at EUR 80,000-166,000/MWp.",
+   "who": "Terna runs MACSE and the connection register; MASE authorises; the sellers are the developers who queued early and the buyers are utilities and infrastructure funds.",
+   "offtake": "MACSE, a 15-year revenue contract. The second auction closed on 24 November 2026 with 16 GWh awarded, bids nearly three times the volume, and clearing 12% below the first auction.",
+   "entrycost": "EUR 80m to 166m per GW of RTB solar, plus battery capex. That is the highest entry price in Europe and it buys a contract whose price is falling.",
+   "timeline": "Second MACSE round delivers in 2029, so a project bought today earns from 2029-2030.",
+   "killer": "The MACSE price keeps falling. Two auctions, two declines, and a third round with the same oversubscription turns the contract into a floor rather than a return."
+  },
+  {
+   "rank": 5,
+   "code": "PT",
+   "name": "Portugal",
+   "verdict": "watch",
+   "ticket": "The auction is built for this size: a minimum bid of 50 MVA and a maximum of 200 MVA per participant, with a four-hour duration requirement. A 50 MVA battery in one lot is a complete entry, not a fragment of a platform.",
+   "product": "A standalone four-hour battery in one of the nine 400 kV lots, 50 to 200 MVA per bidder, or a plant with co-located storage at 50 to 100 MVA.",
+   "scarce": "The grid capacity title itself. New merchant generation requests have been suspended since 2020, so the only way in is the state auction: 750 MVA for standalone storage and 300 MVA for plants, opened on 23 October 2026.",
+   "who": "DGEG and OMIP run the auction, REN operates the grid and can curtail, and municipalities take 30% to 70% of the auction revenue, which makes them interested parties in the outcome.",
+   "offtake": "Merchant day-ahead and balancing only. The capacity mechanism was pre-notified to the European Commission on 19 November 2026 and is not approved, so no fixed payment exists yet.",
+   "entrycost": "The winning bid, plus four-hour battery capex. REN can restrict charging or discharging for 500 full-power hours a year, which costs a four-hour battery up to 15% of its day-ahead revenue in the worst case.",
+   "timeline": "Auction outcome in early 2027, COD 2028-2029, capacity mechanism decision also 2027.",
+   "killer": "No capacity mechanism. If Brussels does not approve it, the Portuguese battery is a merchant asset in the most solar-saturated part of Iberia, competing with Spanish batteries that already hold permits."
+  }
+ ],
+ "near": [
+  {
+   "code": "RS",
+   "name": "Serbia",
+   "why": "The CfD works and clears at EUR 50.9-59/MWh against a EUR 72 ceiling, but the third round has not been called and 18 GW sits in the connection queue. Entry would be buying a consented project, not developing one."
+  },
+  {
+   "code": "TR",
+   "name": "Turkey",
+   "why": "785 MW awarded in YEKA GES-2026 and 26.9 GW of solar installed, but the fixed tariff is USD 0.0325/kWh after a 60-month merchant period, so the case is a currency and merchant bet."
+  }
+ ]
+}
