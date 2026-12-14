@@ -113,14 +113,18 @@ function screen(){
       <button data-f="all" class="on">All</button><button data-f="enter">Enter</button><button data-f="watch">Watch</button><button data-f="no">No</button>
     </div>
     <table class="screen"><thead><tr>
-      <th style="width:3%">#</th><th style="width:17%">Market</th><th style="width:7%">Verdict</th>
-      <th style="width:20%">The number</th><th style="width:34%">What it means</th><th style="width:19%">Source, date</th>
+      <th style="width:3%">#</th><th style="width:13%">Market</th><th style="width:6%">Verdict</th>
+      <th style="width:10%">Technology</th><th style="width:15%">The number</th><th style="width:19%">Cash to hold 30-100 MW</th>
+      <th style="width:8%">EUR 400k cap</th><th style="width:15%">What it means</th><th style="width:11%">Source, date</th>
     </tr></thead><tbody id="rows">
     ${rows.map(r=>`<tr data-v="${r.verdict}" data-c="${r.code}">
       <td class="src">${r.rank}</td>
       <td><span class="cty">${esc(r.name)}</span><span class="lab">${esc(r.region)}</span></td>
       <td>${vpill(r.verdict)}</td>
+      <td><span class="lab" style="font-size:9.5px">${esc(r.tech)}</span></td>
       <td><span class="num">${esc(r.num)}</span><span class="lab">${esc(r.numlab)}</span></td>
+      <td><span class="lab" style="font-size:9.5px">${esc(r.cash)}</span></td>
+      <td><span class="pill ${r.cashok.startsWith("pass")?"watch":(r.cashok==="fail"?"no":"no")}">${esc(r.cashok)}</span></td>
       <td><span class="why">${esc(r.why)}</span></td>
       <td><span class="src">${esc(r.src)}<br>${esc(r.date)}</span></td>
     </tr>`).join("")}
