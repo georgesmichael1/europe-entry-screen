@@ -34,6 +34,8 @@ Only two markets have a published cash figure, and one of them is withdrawn. Spa
 
 Every other market reads not published, with the document that would contain it named.
 
+No market in this screen can currently be shown to pass the EUR 400,000 cap. The ranking therefore rests on the four tests, and where scores tie a market with a published cash requirement above the cap ranks lower. The cash column reports the state of the evidence, not a verdict.
+
 ## The result
 
 39 markets screened. Three pass: **Spain, Greece, Poland**. Eight are on watch: Italy, Portugal, Serbia, Romania, Turkey, Sweden, Finland, United Kingdom. Twenty-eight are a no.
